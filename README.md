@@ -7,7 +7,7 @@ Defined an Amazon S3 bucket and an uploaded object in Terraform, then provisione
 ![Terraform](https://img.shields.io/badge/Terraform-IaC-7B42BC)
 ![AWS](https://img.shields.io/badge/AWS-S3%20%7C%20CLI-orange)
 
-> Guided project built with [NextWork](https://nextwork.ai). Project link: [View Project](https://nextwork.ai/projects/10d3e52a-a2ad-597e-9e1c-33526bde77ba)
+Project link: [View Project](https://nextwork.ai/projects/10d3e52a-a2ad-597e-9e1c-33526bde77ba)
 
 ---
 
